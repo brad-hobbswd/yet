@@ -40,9 +40,10 @@ nav a:hover,nav a[aria-current="page"] { color:var(--gold); }
 .hero {
   min-height:clamp(440px,52vw,650px); display:grid; place-items:center; text-align:center;
   padding:clamp(64px,9vw,110px) 24px clamp(76px,10vw,120px); overflow:hidden; position:relative;
-  background:linear-gradient(180deg,rgba(25,15,20,.22),rgba(25,15,20,.74)),
-    radial-gradient(ellipse at 50% 12%,rgba(240,181,103,.45),transparent 43%),
-    linear-gradient(155deg,#6d4a43 0%,#bd774d 38%,#4b2830 72%,#171016 100%);
+  background-image:linear-gradient(180deg,rgba(25,15,20,.18),rgba(25,15,20,.68)),url("images/E19100EB-56CD-4148-9995-75436E81637C.png");
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
   border-bottom:1px solid var(--line);
 }
 .hero:before { content:""; position:absolute; inset:auto -5% -2px; height:42%; background:linear-gradient(170deg,transparent 20%,rgba(20,16,24,.7) 21%,#171016 78%); clip-path:polygon(0 62%,15% 35%,29% 58%,45% 20%,61% 57%,78% 28%,100% 60%,100% 100%,0 100%); pointer-events:none; }
@@ -136,4 +137,11 @@ h2,h3 { font-family:'Cormorant Garamond',serif; }
 @media (prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto; }
   *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+}
+
+/* Actual book cover artwork */
+.cover-artwork { width:100%; max-width:420px; justify-self:center; }
+.book-cover-image { display:block; width:100%; height:auto; aspect-ratio:2/3; object-fit:contain; border:1px solid var(--gold); border-radius:3px; box-shadow:var(--shadow); }
+@media (max-width:640px) {
+  .cover-artwork { max-width:min(72vw,310px); }
 }
