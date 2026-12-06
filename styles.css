@@ -145,3 +145,19 @@ h2,h3 { font-family:'Cormorant Garamond',serif; }
 @media (max-width:640px) {
   .cover-artwork { max-width:min(72vw,310px); }
 }
+
+
+/* Display the complete banner artwork without duplicate webpage text. */
+.hero {
+  min-height: 0;
+  display: block;
+  padding: 0;
+  text-align: initial;
+  background: none;
+}
+.hero::before { display: none; }
+.hero-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+}
