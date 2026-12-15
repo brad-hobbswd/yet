@@ -149,7 +149,8 @@ h2,h3 { font-family:'Cormorant Garamond',serif; }
 
 /* Homepage banner: complete artwork in a centered, framed container. */
 .hero {
-  width: min(calc(100% - 40px), 1120px);
+  width: var(--page-width);
+  max-width: 1440px;
   min-height: 0;
   display: block;
   margin: 24px auto 0;
