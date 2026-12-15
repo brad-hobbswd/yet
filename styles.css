@@ -147,17 +147,35 @@ h2,h3 { font-family:'Cormorant Garamond',serif; }
 }
 
 
-/* Display the complete banner artwork without duplicate webpage text. */
+/* Homepage banner: complete artwork in a centered, framed container. */
 .hero {
+  width: min(calc(100% - 40px), 1120px);
   min-height: 0;
   display: block;
-  padding: 0;
+  margin: 24px auto 0;
+  padding: 7px;
   text-align: initial;
-  background: none;
+  background: #21151f;
+  border: 1px solid rgba(213,168,92,.48);
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.28);
+  overflow: visible;
 }
 .hero::before { display: none; }
 .hero-banner {
   display: block;
   width: 100%;
   height: auto;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 10px;
+}
+@media (max-width: 640px) {
+  .hero {
+    width: calc(100% - 30px);
+    margin-top: 16px;
+    padding: 5px;
+    border-radius: 12px;
+  }
+  .hero-banner { border-radius: 8px; }
 }
